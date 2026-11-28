@@ -68,10 +68,9 @@
           <p>Code source du NAM Engine disponible dans le repo du projet <u>PsychoPath</u></p><br>
           <img src="NamEngine.png" alt="Logo" style="width:375px;height:281px;">
 
-          <p>Moteur C++ développé en Trio (4 semaines) utilisant l'API DirectX12 et basé sur un Entity Component System (ECS).<br>
-          Couche haut niveau avec Scenes et GameObjects ajoutée pour l'utilisateur.
+          <p>Moteur C++ développé en Trio (4 semaines) utilisant l'API DirectX12 et basé sur un Entity Component System (ECS). Couche haut niveau avec Scenes et GameObjects ajoutée pour l'utilisateur.<br><br>
             
-          J'ai été en charge de m'occuper de la pipeline de rendu, des Lights et du système de Scenes et GameObjects</p>
+          J'ai été en charge de m'occuper de la pipeline de rendu DirectX12, des Lights et du système de Scenes et GameObjects</p>
         </div>
         
         <div class ="project-card">
@@ -82,9 +81,8 @@
           
           <p>Jeu d’Horreur Enigme Parkour dans un asile psychiatrique.<br>
              Jouable clavier et manette, une aventure où l'objectif est de fuir le sujet P5YCH0 qui rôde.<br><br>
-             Développé en 5 semaines en trio (Méthode Waterfall + Kanban) sur <u>notre propre moteur</u>, le NAM Engine.<br>
-            <p>J'ai été en charge d'améliorer le NAM Engine (Materials, Spatial Sound)<br>
-            et de l'ajout de certaines mécaniques (Inventaire, Jumpscare, Sauvegarde, SFX, Menus + Settings)</p>
+             Développé en 5 semaines en trio (Méthode Waterfall + Kanban) sur <u>notre propre moteur</u>, le NAM Engine.<br><br>
+            <p>J'ai été en charge d'améliorer le NAM Engine (Materials, Spatial Sound) et de l'ajout de certaines mécaniques (Inventaire, Jumpscare, Sauvegarde, SFX, Menus + Settings)</p>
           </p>
         </div>
 
@@ -97,7 +95,7 @@
 
           Développé en 3 semaines en trio (Méthode Scrum) en interdisciplinarité avec 2 arts,<br>
           ce projet a été complexe dû aux contraintes du moteur ayant beaucoup de disfonctionnements,<br>
-          nous avons donc dû adapter certaines logiques pour qu'il puisse fonctionner comme recyclage d'entités sans jamais en détruire.<br>
+          nous avons donc dû adapter certaines logiques pour qu'il puisse fonctionner comme recyclage d'entités sans jamais en détruire.<br><br>
 
           J'ai été en charge de créer les mouvements du joueur, le système de tir et recharge des armes et l'arme de mêlée ainsi que des UI.
           </p>
@@ -113,16 +111,16 @@
 
           Développé en 2 semaines en duo (Méthode Waterfall),<br>
           ce projet nous a appris l'architecture client serveur ainsi que la gestion des paquets en TCP et UDP.<br>
-          Nous avons aussi appris à utiliser du multithreading pour paralléliser la réception et l'envoi de données.<br>
+          Nous avons aussi appris à utiliser du multithreading pour paralléliser la réception et l'envoi de données.<br><br>
 
-          J'ai été en charge de créer les différents types de paquets, de gérer les envois et réceptions côté client et serveur ainsi que la visée.
+          J'ai été en charge de créer les différents types de paquets, de gérer les envois et réceptions côté client et serveur ainsi que la visée du canon.
           </p>
           
         </div>
 
         <div class ="project-card">
           <h2><u>Subway Runner</u></h2>
-          <p>C++, Moteur fourni GCE, Course infinie (comme Subway Surfers), 3C (Character Camera Controller), Génération et recyclage de Chunks, Editeur de chunks par texte, ennemis à comportement simple </p>
+          <p>C++, Moteur fourni SimpleRenderer, Course infinie (comme Subway Surfers), 3C (Character Camera Controller), Génération et recyclage de Chunks, Editeur de chunks par texte, ennemis à comportement simple </p>
           <a href="https://github.com/nf73-sshi/SubwayRunner" target="_blank">Repo Github</a><br><br>
            <video width="500" height="281" controls>
             <source src="Runner.mp4" type="video/mp4">
@@ -132,8 +130,8 @@
 
           Développé en 2 semaines en duo (Méthode Waterfall),<br>
           Ce projet nous a permis de découvrir la méthode des 3C qui consiste à séparer les responsabilités entre Character, Camera et Controller,<br>
-          Il nous a aussi permis de créer un système de Chunks qui se génère au fil du temps et de recycler ceux déjà passés, puis générer des chunks avec du texte.<br>
-          Nous avons pu implémenter des pièces à ramasser, des ennemis et des bonus sur le chemin ainsi qu'un mode vue à la première personne.<br>
+          Il nous a aussi permis de créer un système de Chunks qui se génère au fil du temps et de les recycler, puis en générer avec du texte.<br>
+          Nous avons pu implémenter des pièces à ramasser, des ennemis et des bonus sur le chemin ainsi qu'un mode vue à la première personne.<br><br>
             
           J'ai été en charge de créer le système de chunks et son éditeur, la physique, collisions du personnage ainsi les UI dynamiques.
           </p>
@@ -142,7 +140,7 @@
 
         <div class ="project-card">
           <h2><u>Geometry 3D</u></h2>
-          <p>C++, Moteur fourni GCE, Découverte 3D, Transform, Collisions AABB/Spheres, Minijeux</p>
+          <p>C++, Moteur fourni SimpleRenderer, Découverte 3D, Transform, Collisions AABB/Spheres, Minijeux</p>
           <a href="https://github.com/nf73-sshi/Projet1-Geometry3D">Repo Github</a><br><br>
           <video width="500" height="281" controls>
             <source src="Geometry3D.mp4" type="video/mp4">
@@ -172,7 +170,9 @@
              Le robot possède une ruée, un pistolet à bulles pour hydrater la végétation et un désherbant pour éliminer les plantes nocives.<br><br>
             
              Développé en 2 semaines en interdisciplinarité (5 Devs, 3 Arts, 2 Business) sur un moteur fourni au préalable (Light Engine).<br>
-             Ce moteur a du être amélioré pour subvenir aux attentes du jeu (AssetManager, StateMachine, Animations, SFX).
+             Ce moteur a du être amélioré pour subvenir aux attentes du jeu (AssetManager, StateMachine, Animations, SFX).<br><br>
+
+             J'ai été en charge de faire la détection de collisions entre AABB, la gestion de tir et de visée de tous les outils du robot ainsi que de son dash.
           </p>
         </div>
         
@@ -204,7 +204,7 @@
              Une version 3D (<u>branche Main-3D sur Github</u>) ajoute la hauteur, un agent ne peut franchir qu'1 seule case de hauteur par déplacement.<br>
              Les contrôles sont écrits dans le fichier main.cpp de chaque version du projet<br><br>
             
-             Développé en 2 semaines en Duo en C++ sur un moteur fourni (Light Engine) où la structure du Pathfinding a dû être implémentée.<br>
+             Développé en 2 semaines en Duo, la structure du Pathfinding et du jeu a été implémentée majoritairement en Pair Programming.<br>
           </p>
         </div>
 
